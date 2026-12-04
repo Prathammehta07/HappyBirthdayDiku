@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="robots" content="noindex">
+  <title>Happy 20th Birthday Diku 🎀</title>
+  <link rel="icon"
+    href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎂</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700;800&family=Dancing+Script:wght@600;700&family=Great+Vibes&family=Playfair+Display:ital,wght@0,600;1,600&family=Sansita:ital,wght@1,400;1,700&family=Titan+One&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+  <div id="fx" aria-hidden="true"></div>
+  <canvas id="confetti" aria-hidden="true"></canvas>
+
+  <main>
+    <section id="home">
+      <svg class="bunting" viewBox="0 0 400 80" preserveAspectRatio="xMidYMin slice" aria-hidden="true"></svg>
+      <span class="deco d1">✦</span><span class="deco d2">✿</span><span class="deco d3">✦</span><span
+        class="deco d4">✿</span><span class="deco d5">✦</span><span class="deco d6">✿</span>
+
+      <div class="bouquet left" aria-label="Left birthday balloons">
+        <button type="button" class="party-balloon p1" style="--bc:#ff7882;--d:0s" aria-label="Pop pink balloon"><span>♥</span></button>
+        <button type="button" class="party-balloon p2" style="--bc:#ffd54a;--d:.6s" aria-label="Pop yellow balloon"><span>★</span></button>
+        <button type="button" class="party-balloon p3" style="--bc:#ffa6c1;--d:1.2s" aria-label="Pop blush balloon"><span>20</span></button>
+        <button type="button" class="party-balloon p4" style="--bc:#9be0d6;--d:1.8s" aria-label="Pop mint balloon"></button>
+      </div>
+      <div class="bouquet right" aria-label="Right birthday balloons">
+        <button type="button" class="party-balloon p1" style="--bc:#f598b5;--d:.3s" aria-label="Pop rose balloon"><span>☺</span></button>
+        <button type="button" class="party-balloon p2" style="--bc:#ff8a96;--d:.9s" aria-label="Pop coral balloon"><span>♥</span></button>
+        <button type="button" class="party-balloon p3" style="--bc:#ffe08a;--d:1.5s" aria-label="Pop gold balloon"><span>✿</span></button>
+        <button type="button" class="party-balloon p4" style="--bc:#d8b4f8;--d:2.1s" aria-label="Pop lavender balloon"></button>
+      </div>
+
+      <h1 class="title">
+        <svg class="hat" viewBox="0 0 100 100" aria-hidden="true">
+          <defs>
+            <pattern id="dash" width="9" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(18)">
+              <rect width="9" height="12" fill="#ff7882" />
+              <rect x="3" y="2" width="2.5" height="6" rx="1" fill="#fff" />
+            </pattern>
+          </defs>
+          <ellipse cx="34" cy="62" rx="16" ry="36" transform="rotate(-48 34 62)" fill="#223444" />
+          <path d="M8 40 L88 12 L62 90 Z" fill="url(#dash)" stroke="#223444" stroke-width="3" stroke-linejoin="round" />
+          <text x="76" y="24" font-size="30" fill="#223444">✿</text>
+        </svg>
+        <span class="happy" data-t="Happy">Happy</span>
+        <span class="bday" data-t="Birthday">Birthday</span>
+      </h1>
+
+      <div class="pill date"><i>★</i><span>5 December</span><i>★</i></div>
+      <div class="actions">
+        <button class="pill" id="openBook">❤️ Click Here Diku</button>
+        <button class="pill" id="openNote">💌 From Pratham</button>
+      </div>
+
+      <div class="portrait">
+        <div class="balloon b1"><span>☺</span></div>
+        <div class="balloon b2"></div>
+        <img src="assets/portrait.jpg" alt="A favourite memory with Diku">
+        <svg class="badge" viewBox="0 0 100 100" aria-hidden="true">
+          <circle cx="50" cy="50" r="47" fill="#ff7882" stroke="#333" stroke-width="5" />
+          <path id="ring" d="M50 15a35 35 0 1 1-.1 0" fill="none" />
+          <text font-size="10" font-weight="700" fill="#333">
+            <textPath href="#ring" textLength="214">HAPPY • BIRTHDAY •</textPath>
+          </text>
+          <circle cx="50" cy="50" r="19" fill="#ffeeee" stroke="#333" stroke-width="3" />
+          <text x="50" y="58" text-anchor="middle" font-size="22" fill="#b30f1f">♥</text>
+        </svg>
+        <div class="dear">Dear Diku</div>
+      </div>
+
+      <button class="envelope" id="envelope" aria-label="Open the letter">
+        <span class="flap"></span><span class="stamp">💗<small>LOVE</small></span>
+        <span class="to"><small>TO</small>Diku</span><span class="seal">D</span>
+      </button>
+      <a class="scroll-hint" href="#cake">Make a wish ↓</a>
+    </section>
+
+    <section id="cake">
+      <span class="sticker s1" aria-hidden="true">🐱<b>🎀</b></span>
+      <span class="sticker s2" aria-hidden="true">🐈💕🐈</span>
+      <span class="sticker s3" aria-hidden="true">🌷</span>
+      <span class="sticker s4" aria-hidden="true">💐</span>
+      <span class="sticker s5" aria-hidden="true">💋 ♥<br>love you<br>♡ ♥ ♡</span>
+
+      <div class="cake" id="cakeArt">
+        <div class="candles">
+          <div class="candle"><span class="flame"></span><span class="smoke"></span></div>
+          <div class="candle tall"><span class="flame"></span><span class="smoke"></span></div>
+          <div class="candle"><span class="flame"></span><span class="smoke"></span></div>
+        </div>
+        <svg viewBox="0 0 270 128" aria-hidden="true">
+          <rect x="20" y="18" width="230" height="92" rx="10" fill="#a8867a" />
+          <path d="M20 42h230v13H20zM20 76h230v13H20z" fill="#8b6a60" />
+          <path
+            d="M20 12Q22 2 50 4T135 3T250 6Q256 20 248 60Q238 68 232 40Q222 20 205 36T165 50Q150 18 125 24T108 55Q98 70 96 40Q88 20 62 28T55 92Q45 105 43 80Q45 30 28 38T20 28Z"
+            fill="#fffaeb" />
+          <g fill="#ff7882">
+            <circle cx="52" cy="18" r="3" />
+            <circle cx="92" cy="14" r="2.8" fill="#ffd54a" />
+            <circle cx="135" cy="16" r="3.2" />
+            <circle cx="178" cy="13" r="2.8" fill="#8ed1c6" />
+            <circle cx="218" cy="19" r="3" />
+            <circle cx="72" cy="24" r="2.5" fill="#b94f75" />
+            <circle cx="155" cy="24" r="2.5" fill="#ffd54a" />
+            <circle cx="202" cy="28" r="2.5" />
+          </g>
+          <rect x="106" y="57" width="58" height="32" rx="16" fill="#fff6c7" stroke="#2f2426" stroke-width="2.5" />
+          <text x="135" y="79" text-anchor="middle" font-family="Baloo 2, sans-serif" font-size="20" font-weight="800" fill="#8f1020">20</text>
+          <rect x="6" y="108" width="258" height="10" rx="5" fill="#fffaeb" />
+          <rect x="44" y="118" width="182" height="6" rx="3" fill="#f3d4d8" />
+        </svg>
+      </div>
+
+      <h2 class="script">Happy 20th Birthday!</h2>
+      <p id="wish" aria-live="polite">Close your eyes, make a wish, Diku…</p>
+      <button class="pill" id="blow">🌬️ Blow the Candle</button>
+      <a class="scroll-hint cake-next" href="#gifts">Open your gifts ↓</a>
+    </section>
+
+    <section id="gifts">
+      <h2 class="script">Birthday Gifts For You</h2>
+      <p class="sub">Tap each gift box to unwrap your surprises, Diku 🎁</p>
+      <p class="gift-status" id="giftStatus" aria-live="polite"></p>
+      <div class="gift-grid" id="giftGrid"></div>
+      <button class="pill" id="giftToggle">🎁 Unwrap All Gifts</button>
+      <a class="scroll-hint" href="#magazine">Open birthday magazine ↓</a>
+    </section>
+
+    <section id="magazine">
+      <div class="mag-header">
+        <span class="mag-kicker">SPECIAL COLLECTOR'S ISSUE • VOL. 20</span>
+        <h2 class="script">The Diku Birthday Magazine</h2>
+        <p class="sub">12 favorite memories, curated into a glossy 20th birthday edition ✨</p>
+      </div>
+
+      <div class="mag-book" id="magBook" tabindex="0" aria-label="Birthday Magazine Reader">
+        <div class="mag-stage" id="magStage"></div>
+      </div>
+
+      <div class="mag-controls">
+        <button class="pill mag-btn" id="magPrev" aria-label="Previous page">← Prev</button>
+        <span class="mag-counter" id="magCounter">Cover</span>
+        <button class="pill mag-btn" id="magNext" aria-label="Next page">Next →</button>
+      </div>
+
+      <div class="mag-dots" id="magDots" aria-label="Magazine pages"></div>
+      <div class="mag-strip" id="magStrip" aria-label="All 12 magazine photos"></div>
+      <a class="scroll-hint" href="#scrapbook">See our scrapbook ↓</a>
+    </section>
+
+    <section id="scrapbook">
+      <h2 class="script">Our Scrapbook</h2>
+      <p class="sub">Little moments, kept forever 💗</p>
+      <div class="gallery" id="gallery"></div>
+      <label class="pill upload">📷 Add Photos<input type="file" id="photoInput" accept="image/*" multiple></label>
+      <p class="hint">Photos added here are saved only on this device.</p>
+      <div class="memories">
+        <article><span>🌸</span>
+          <h3>Your smile</h3>
+          <p>The kind that makes any day brighter.</p>
+        </article>
+        <article><span>🎂</span>
+          <h3>Twenty</h3>
+          <p>A new chapter, full of adventures.</p>
+        </article>
+        <article><span>💌</span>
+          <h3>My wish</h3>
+          <p>Everything your heart is wishing for.</p>
+        </article>
+      </div>
+      <a class="pill" href="#home">↑ Back to top</a>
+      <footer>Made with love by Pratham ♥</footer>
+    </section>
+  </main>
+
+  <div class="music">
+    <button id="play" aria-label="Play music">🎵 <span>Play</span></button>
+    <label title="Use your own MP3" aria-label="Upload an MP3">⬆<input type="file" id="musicInput"
+        accept="audio/*"></label>
+  </div>
+  <audio id="audio" loop preload="none"></audio>
+
+  <a class="scrapbtn" href="#scrapbook">Our Scrapbook <b>→</b></a>
+
+  <div class="modal dark" id="book" role="dialog" aria-modal="true" aria-label="Birthday book" hidden>
+    <button class="close" aria-label="Close">✕</button>
+    <button class="cover" id="cover">
+      <span class="tape"></span>
+      <small>A LITTLE BOOK OF MEMORIES</small>
+      <strong>Dear Diku</strong>
+      <em>Happy<br>Birthday!</em>
+      <span>A sweet message just for you… 💌</span>
+      <img src="assets/portrait.jpg" alt="">
+      <u>MADE WITH LOVE ♥</u>
+      <small>tap to open</small>
+    </button>
+    <div class="page" id="page" hidden>
+      <button class="close page-close" aria-label="Close">✕</button>
+      <span class="bow">🎀</span>
+      <h2 class="script">For My Diku</h2>
+      <div class="letter" data-template="letterText"></div>
+    </div>
+  </div>
+
+  <div class="modal" id="note" role="dialog" aria-modal="true" aria-label="Letter from Pratham" hidden>
+    <div class="paper">
+      <button class="close" aria-label="Close">✕</button>
+      <div class="paper-head"><span>💌 A Note For You</span></div>
+      <div class="letter" data-template="noteText"></div>
+    </div>
+  </div>
+
+  <template id="letterText">
+    <p class="salutation">🎂 Happy Birthday, My Diku! ❤️🦋</p>
+    <p>You are one of the most special people in my life. I may not always express it, but you truly mean a lot to me. 🥹💗</p>
+    <p>I wish your life is always filled with happiness, endless love, and beautiful memories. May all your dreams come true, and may your smile never fade. ✨🌸</p>
+    <p>Stay happy, keep smiling, and always be the same beautiful soul you are. 🫶🏻💫</p>
+    <p class="wish-line">Happy 20th Birthday Once Again! 🎀🎉</p>
+    <p class="sign">Lots of love,<br>Pratham ❤️🧿</p>
+  </template>
+
+  <template id="noteText">
+    <p class="salutation">💖 My Diku ❤️✨🦋</p>
+    <p>You make my life more beautiful just by being in it. 🌷 I’m truly lucky to have you. Your smile means the world to me, and I always wish to see you happy. 🥹💗🧿</p>
+    <p>Never stop smiling, keep chasing your dreams, and always remember how special you are to me. 🌸✨</p>
+    <p class="wish-line">You will always have a special place in my heart. 🫶🏻❤️♾️</p>
+    <p class="sign">With lots of love,<br>Pratham 💌😘</p>
+  </template>
+
+  <script src="js/config.js"></script>
+  <script src="js/app.js"></script>
+</body>
+
+</html>
